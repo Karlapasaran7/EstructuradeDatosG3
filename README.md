@@ -9,6 +9,6 @@ En este repositorio podras encontrar temas relacionados con estructuras de datos
 6. Pilas
 7. Colas
 8. Metodos de ordenamiento
-9. Arbolres 
+9. Arboles 
 
-![Estructura de Datos](./img/imagen estrustura de datos.png)
+![Estructura de Datos](./img/imagen%20estrustura%20de%20datos.png)
